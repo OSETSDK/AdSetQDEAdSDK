@@ -1,0 +1,13 @@
+//
+//  module.modulemap
+//  ADSaasSDK
+//
+//  Created by YJoo on 2025/9/15.
+//
+
+framework module AdSetQDEAdSDK {
+  umbrella header "AdSetQDEAdSDK.h"
+
+  export *
+  module * { export * }
+}
